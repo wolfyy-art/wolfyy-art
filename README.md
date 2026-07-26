@@ -41,3 +41,10 @@ Mission.......... Building intelligent cloud applications.
 > Welcome to my developer terminal.
 
 ```
+## GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=wolfyy-art&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=wolfyy-art&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=wolfyy-art&theme=tokyonight&hide_border=true)
