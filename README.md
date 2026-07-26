@@ -58,3 +58,5 @@ Mission.......... Building intelligent cloud applications.
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
 ![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql)
+![](https://komarev.com/ghpvc/?username=wolfyy-art&color=blueviolet)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=wolfyy-art&theme=tokyo-night)
